@@ -28,7 +28,7 @@ jobs:
           # A relative `lts/-N` drifts upward as new LTS lines ship, so the
           # declared minimum silently stops being tested.
           - os: ubuntu-latest
-            node: '18'
+            node: '24'
 
     runs-on: ${{ matrix.os }}
     # This has copy/paste steps and should be refactored using DRY
